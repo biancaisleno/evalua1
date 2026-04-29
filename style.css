@@ -1,0 +1,103 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background: #b7ef63;
+  height: 100vh;
+}
+
+/*
+# Fondo verde
+# height ocupa toda la pantalla
+*/
+
+
+.contenedor{
+  width: 800px;
+  margin: 70px auto;
+  position: relative;
+}
+
+/*
+# width tamaño del contenedor
+# margin centra el contenedor
+# position relative ayuda a mover cuadros
+*/
+
+
+.cuadro{
+  width: 300px;
+  height: 210px;
+  background: #ececec;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  position: absolute;
+}
+
+/*
+# position absolute permite mover cada cuadro manualmente
+*/
+
+
+.uno{
+  top: 0;
+  left: 40px;
+}
+
+/*
+# Primer cuadro
+*/
+
+
+.dos{
+  top: 10px;
+  left: 430px;
+}
+
+/*
+# Segundo cuadro un poco más abajo
+*/
+
+
+.tres{
+  top: 240px;
+  left: 60px;
+}
+
+/*
+# Tercer cuadro más corrido
+*/
+
+
+.cuatro{
+  top: 250px;
+  left: 420px;
+}
+
+/*
+# Cuarto cuadro
+*/
+
+
+h1{
+  font-size: 30px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+img{
+  width: 100px;
+}
+
+p{
+  font-size: 17px;
+  line-height: 1.5;
+  color: #222;
+}
